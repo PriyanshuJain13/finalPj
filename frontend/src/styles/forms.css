@@ -1,0 +1,132 @@
+.form-container {
+  max-width: 500px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #FFEFD5;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.form-title {
+  text-align: center;
+  color: #8B4513;
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #5C4033;
+  font-weight: bold;
+}
+
+.form-input,
+.form-textarea,
+.form-select {
+  width: 100%;
+  padding: 0.8rem;
+  border: 2px solid #D2B48C;
+  border-radius: 5px;
+  font-size: 1rem;
+  background-color: #FFF8F0;
+  color: #5C4033;
+  transition: border-color 0.3s ease;
+}
+
+.form-input:focus,
+.form-textarea:focus,
+.form-select:focus {
+  outline: none;
+  border-color: #D2691E;
+}
+
+.form-textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.form-button {
+  width: 100%;
+  padding: 1rem;
+  background-color: #D2691E;
+  color: #FFF8F0;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.form-button:hover {
+  background-color: #A0522D;
+}
+
+.form-button:disabled {
+  background-color: #D2B48C;
+  cursor: not-allowed;
+}
+
+.form-error {
+  color: #8B0000;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+.form-success {
+  color: #006400;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+  text-align: center;
+}
+
+.form-link {
+  text-align: center;
+  margin-top: 1rem;
+  color: #5C4033;
+}
+
+.form-link a {
+  color: #D2691E;
+  font-weight: bold;
+}
+
+.file-input-wrapper {
+  position: relative;
+  overflow: hidden;
+  display: inline-block;
+  width: 100%;
+}
+
+.file-input-label {
+  display: block;
+  padding: 0.8rem;
+  background-color: #F5DEB3;
+  color: #5C4033;
+  border: 2px dashed #D2B48C;
+  border-radius: 5px;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.file-input-label:hover {
+  background-color: #FFE4B5;
+}
+
+.file-input {
+  position: absolute;
+  left: -9999px;
+}
+
+.image-preview {
+  margin-top: 1rem;
+  max-width: 100%;
+  max-height: 300px;
+  border-radius: 5px;
+  object-fit: cover;
+}

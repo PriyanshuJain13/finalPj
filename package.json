@@ -1,0 +1,21 @@
+{
+  "name": "arthub",
+  "version": "1.0.0",
+  "description": "Art marketplace platform",
+  "scripts": {
+    "setup": "npm run install-backend && npm run install-frontend",
+    "install-backend": "cd backend && npm install",
+    "install-frontend": "cd frontend && npm install",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm start",
+    "client": "cd frontend && npm start",
+    "build": "cd frontend && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "mongoose": "^8.19.2",
+    "nodemailer": "^7.0.10"
+  }
+}
